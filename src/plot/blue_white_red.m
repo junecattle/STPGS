@@ -1,0 +1,6 @@
+function cmap = blue_white_red(n)
+t = linspace(0, 1, n)';
+cmap = [interp1([0 0.5 1], [0.1 0.1 0.8], t), ...
+        interp1([0 0.5 1], [0.1 0.9 0.1], t), ...
+        interp1([0 0.5 1], [0.8 0.1 0.1], t)];
+end

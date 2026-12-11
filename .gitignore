@@ -1,0 +1,4 @@
+data/real/*
+!data/real/README.md
+*.asv
+*.autosave
